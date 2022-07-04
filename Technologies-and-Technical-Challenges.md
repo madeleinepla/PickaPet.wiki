@@ -1,5 +1,3 @@
-PickaPet was developed with Node, Express, MongoDB for backend and React with Redux for frontend.
-
 ### Technologies
 
 - Languages: Javascript, HTML 5, and CSS 3
