@@ -6,7 +6,7 @@
 - Hosting: Heroku
 
 ### Technical Challenges
-* Every team member is new to the MERN stack and will face a learning curve for even basic implementation
+* Every team member is new to the MERN stack and will face a learning curve for basic implementation
 * We would like to include animations created entirely in css, but with time constraints, this may unfeasible
 * Mastering the git workflow and overcoming merge branch errors
 
