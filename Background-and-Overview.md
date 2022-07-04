@@ -1,0 +1,2 @@
+PickaPet is an interactive app where you get to adopt your own virtual pet. Users can log in and add up to 4 pets to their home. At home they'll be able to interact with their pet in many ways including feeding, bathing, and playing. Users will be able to find friends based on username, pet names, and pet types. They can play with their friends' pets as well.
+PickaPet was built using the MERN stack.
