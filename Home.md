@@ -1,5 +1,5 @@
 # Welcome to the PickaPet wiki!
-<add heroku website>
+[add heroku website]
 
 ## Design Docs
 * [Background and Overview](https://github.com/madeleinepla/virtual_pet/wiki/Background-and-Overview)
